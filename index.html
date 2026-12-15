@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>United Colonies to United States</title>
+<meta name="description" content="A data visualization of the birth of the United States, told through 4,167 issues of 34 colonial newspapers, 1770–1783. Search the archive for your own words.">
+<meta name="author" content="Bernat Saiz Pascual">
+<link rel="canonical" href="https://bernatsaiz.com/united-colonies-to-united-states/">
+<meta name="theme-color" content="#0e0d0c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="United Colonies to United States">
+<meta property="og:title" content="United Colonies to United States">
+<meta property="og:description" content="A data visualization of the birth of the United States, told through 4,167 issues of 34 colonial newspapers, 1770–1783. Search the archive for your own words.">
+<meta property="og:url" content="https://bernatsaiz.com/united-colonies-to-united-states/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://bernatsaiz.com/united-colonies-to-united-states/media/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Two 18th-century newspaper clippings on a dark page: one with “United Colonies” highlighted in green, the word “to”, and one with “these United States” highlighted in gold. A data visualization, 1770–1783.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="United Colonies to United States">
+<meta name="twitter:description" content="A data visualization of the birth of the United States, told through 4,167 issues of 34 colonial newspapers, 1770–1783. Search the archive for your own words.">
+<meta name="twitter:image" content="https://bernatsaiz.com/united-colonies-to-united-states/media/share.jpg">
+<meta name="twitter:image:alt" content="Two 18th-century newspaper clippings on a dark page: one with “United Colonies” highlighted in green, the word “to”, and one with “these United States” highlighted in gold. A data visualization, 1770–1783.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "United Colonies to United States",
+  "headline": "United Colonies to United States",
+  "description": "A data visualization of the birth of the United States, told through 4,167 issues of 34 colonial newspapers, 1770–1783. Search the archive for your own words.",
+  "url": "https://bernatsaiz.com/united-colonies-to-united-states/",
+  "image": "https://bernatsaiz.com/united-colonies-to-united-states/media/share.jpg",
+  "inLanguage": "en",
+  "author": { "@type": "Person", "name": "Bernat Saiz Pascual" },
+  "datePublished": "2026-12-15",
+  "temporalCoverage": "1770/1783",
+  "spatialCoverage": "The thirteen American colonies",
+  "genre": "Interactive data visualization",
+  "keywords": "American Revolution, colonial newspapers, Chronicling America, Library of Congress, Smithsonian, Revolution Crossroads, content analysis, data visualization",
+  "isBasedOn": {
+    "@type": "Dataset",
+    "name": "Revolution Crossroads: Chronicling America 1770–1810",
+    "url": "https://huggingface.co/datasets/RevolutionCrossroads/loc_chronicling_america_1770-1810",
+    "creator": [
+      { "@type": "Organization", "name": "Smithsonian Institution" },
+      { "@type": "Organization", "name": "Library of Congress" }
+    ]
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=IM+Fell+English:ital@0;1&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+
+<header class="hero" id="hero">
+  <div class="hero-stage" aria-hidden="true">
+    <div class="hero-film" id="hero-film">
+      <div class="hero-frame" id="hero-frame">
+        <video class="hero-video" id="hero-video" muted playsinline preload="auto"
+               data-large="media/hero_2400.mp4" data-small="media/hero_1200.mp4"
+               data-large-start="media/hero_start_2400.jpg" data-small-start="media/hero_start_1200.jpg"
+               data-large-end="media/hero_end_2400.jpg" data-small-end="media/hero_end_1200.jpg"></video>
+      </div>
+      <div class="hero-texture"></div>
+    </div>
+    <div class="hero-tint hero-tint-multiply" id="hero-tint-multiply"></div>
+    <div class="hero-tint hero-tint-screen" id="hero-tint-screen"></div>
+    <div class="hero-dim" id="hero-dim"></div>
+  </div>
+  <p class="visually-hidden">A video: newspaper pages of 1775 and 1776, one after the other, faster and faster, with the words United Colonies, until one says these United States.</p>
+  <div class="hero-words">
+    <div class="hero-shade"></div>
+    <div class="hero-bar">
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="menu-panel">Menu</button>
+      <nav class="hero-nav" aria-label="Sections">
+        <a href="#archive">Newspaper archive</a>
+        <a href="#words">Content analysis</a>
+        <a href="#search">Word search</a>
+        <a href="#about">About this project</a>
+      </nav>
+    </div>
+    <div class="hero-title">
+      <h1><span class="hero-line">United Colonies</span> <span class="hero-line"><em class="hero-to">to</em>United States</span></h1>
+    </div>
+    <div class="hero-under">
+      <p class="hero-sub">The birth of a new country, seen through the newspapers of the thirteen colonies</p>
+      <p class="hero-years">1770 – 1783</p>
+    </div>
+  </div>
+  <button class="hero-replay" id="hero-replay" type="button" aria-label="Play the video again" hidden>
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4 4v4.5h4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <div class="hero-fade" aria-hidden="true"></div>
+</header>
+
+<div class="menu-panel" id="menu-panel" hidden>
+  <button class="menu-close" id="menu-close" type="button" aria-label="Close the menu">&times;</button>
+  <nav aria-label="Sections">
+    <a href="#archive">Newspaper archive</a>
+    <a href="#words">Content analysis</a>
+    <a href="#search">Word search</a>
+    <a href="#about">About this project</a>
+  </nav>
+</div>
+
+<section class="scrolly" id="archive">
+  <div class="stage" id="stage">
+    <svg id="map" aria-hidden="true"></svg>
+    <canvas id="pages" aria-label="Every surviving issue of the newspapers of 1770–1783, one rectangle per issue"></canvas>
+    <svg id="labels" aria-hidden="true"></svg>
+    <div class="tooltip" id="tooltip" hidden></div>
+  </div>
+
+  <div class="steps" id="steps">
+    <div class="step card" data-layout="cloud">
+      <p>The separation of the thirteen colonies from Great Britain was a long and uneven process. How opinion shifted over its course is difficult to establish, since the views of most colonists were never recorded.</p>
+    </div>
+    <div class="step card" data-layout="cloud">
+      <p>Part of that shift, however, was set down in print. Each week the colonial newspapers carried news, correspondence and debate on the conflict, and many of their issues survive.</p>
+    </div>
+    <div class="step card" data-layout="cloud">
+      <p>Through the Revolution Crossroads project, the Smithsonian Institution and the Library of Congress have digitised these newspapers and transcribed their text by machine. Their vocabulary can therefore be counted month by month, across 4,167 issues of 34 newspapers printed between 1770 and 1783. Each point on this page is one of those issues.</p>
+    </div>
+    <div class="step card" data-layout="block">
+      <p>The archive holds only the issues that survived. Before the words are counted, it is worth considering what it contains.</p>
+    </div>
+    <div class="step view" data-layout="timeline">
+      <p><span class="when-rows">Each row</span><span class="when-columns">Each column</span> is a newspaper and each mark an issue. Most appeared weekly. The record is uneven across the years: seven newspapers survive for 1775, sixteen for 1776.<span class="click-hint">Click or tap an issue to see its pages.</span></p>
+    </div>
+    <div class="step spacer" data-layout="timeline"></div>
+    <div class="step view" data-layout="map">
+      <p>They were printed in twelve towns, from Portsmouth, New Hampshire, to Charleston, South Carolina.<span class="click-hint">Click or tap an issue to see its pages.</span></p>
+    </div>
+    <div class="step spacer" data-layout="map"></div>
+  </div>
+</section>
+
+<div class="viewer" id="viewer" hidden>
+  <div class="viewer-box">
+    <button type="button" class="close" id="viewer-close" aria-label="Close">×</button>
+    <div class="viewer-meta" id="viewer-meta"></div>
+    <div class="viewer-pages" id="viewer-pages"></div>
+  </div>
+</div>
+
+<main class="words" id="words">
+  <div class="section-head">
+    <h2>The words</h2>
+    <p>Each chart follows two words, or two kinds of names, month by month, 1770&ndash;1783. The space between the two lines takes the colour of the word used more:
+      <span class="w-old">green</span> for the word of the tie with Britain, <span class="w-new">buff</span> for the word of independence. Hover a month to read a text of that month.</p>
+  </div>
+
+  <section class="pair">
+    <h3>Reconciliation or independence</h3>
+    <p class="how">The two words show whether the papers still hoped to settle the quarrel with Britain or wanted to leave it.</p>
+    <div class="names-sides"><p class="names-words"><span class="term w-old">reconciliation</span> <span class="term w-new">independence</span></p></div>
+    <div id="tug-reconciliation" class="chart tug-chart" data-old="reconciliation" data-new="independence"></div>
+  </section>
+
+  <section class="pair">
+    <h3>Words used to name land</h3>
+    <p class="how">Each line counts how often the words of its side appear, taken from Richard Merritt&rsquo;s list, whatever land they refer to.</p>
+    <div class="names-sides">
+      <div class="names-side"><p class="names-side-label w-old">British</p><p class="names-words"><span class="term w-old">colonies</span> <span class="term w-old">provinces</span> <span class="term w-old">British America</span> <span class="term w-old">His Majesty&rsquo;s colonies</span> <span class="term w-old">English colonies</span> <span class="term w-old">British North America</span></p></div>
+      <div class="names-side"><p class="names-side-label w-new">American</p><p class="names-words"><span class="term w-new">America</span> <span class="term w-new">the continent</span> <span class="term w-new">North America</span> <span class="term w-new">American colonies</span> <span class="term w-new">United Colonies</span> <span class="term w-new">colonies in America</span></p></div>
+    </div>
+    <div id="tug-names-land" class="chart tug-chart" data-kind="land" data-old="British names" data-new="American names" data-old-key="land british" data-new-key="land american"></div>
+  </section>
+
+  <section class="pair">
+    <h3>Words used to name people</h3>
+    <p class="how">The same count for words that name groups of people, whatever group they refer to.</p>
+    <div class="names-sides">
+      <div class="names-side"><p class="names-side-label w-old">British</p><p class="names-words"><span class="term w-old">colonists</span> <span class="term w-old">provincials</span> <span class="term w-old">His Majesty&rsquo;s subjects in America</span> <span class="term w-old">Royal Americans</span> <span class="term w-old">British Americans</span></p></div>
+      <div class="names-side"><p class="names-side-label w-new">American</p><p class="names-words"><span class="term w-new">Americans</span> <span class="term w-new">continentals</span> <span class="term w-new">North Americans</span> <span class="term w-new">American colonists</span></p></div>
+    </div>
+    <div id="tug-names-people" class="chart tug-chart" data-kind="people" data-old="British names" data-new="American names" data-old-key="people british" data-new-key="people american"></div>
+  </section>
+
+  <section class="pair">
+    <h3>United Colonies or United States</h3>
+    <p class="how">The Congress called the union the United Colonies until it adopted the name United States in September 1776.</p>
+    <div class="names-sides"><p class="names-words"><span class="term w-old">United Colonies</span> <span class="term w-new">United States</span></p></div>
+    <div id="tug-united" class="chart tug-chart" data-old="united colonies" data-new="united states"></div>
+  </section>
+</main>
+
+<div id="word-tooltip" class="word-tooltip" hidden></div>
+
+<section class="search" id="search">
+  <h2>Search any word</h2>
+  <p class="search-lead">The same measure, month by month, for every word that appears in at least 50 texts of 1770–1783.</p>
+  <form id="search-form" class="search-form" autocomplete="off">
+    <input id="search-input" type="search" list="suggestions" placeholder="liberty, tea, slavery…" aria-label="Word to search" disabled>
+    <datalist id="suggestions"></datalist>
+    <button type="submit" disabled>Search</button>
+  </form>
+  <p class="search-small">One word at a time. Click a word to remove it.</p>
+  <p id="search-message" class="message" aria-live="polite"></p>
+  <div id="chips" class="chips"></div>
+  <div id="chart-search" class="chart"></div>
+</section>
+
+<section class="method" id="about">
+  <h2>About this project</h2>
+  <p class="method-lead">This project examines whether the break with Britain can be traced in the language of the colonial press. It applies a method of content analysis developed in the 1960s, which counted the names newspapers gave to the colonies and their inhabitants, to a newly digitised archive.</p>
+
+  <dl class="method-list">
+    <div class="method-row">
+      <dt>Rationale</dt>
+      <dd>There are no surveys of colonial opinion, but newspapers printed news, correspondence and political debate every week. The names a newspaper used for the colonies and their inhabitants, and the vocabulary of the debate, indicate the community it identified with and when that identification changed. This page measures the monthly frequency of a selection of these terms from 1770 to 1783; the search tool allows readers to measure others.</dd>
+    </div>
+    <div class="method-row">
+      <dt>The data</dt>
+      <dd>The newspapers come from <a href="https://www.loc.gov/collections/chronicling-america/">Chronicling America</a>, the Library of Congress&rsquo;s collection of digitised historic newspapers. As part of the Revolution Crossroads project, the Smithsonian Institution and the Library of Congress released its pages from 1770 to 1810 as an open dataset of 77,793 pages, together with a new machine transcription (OCR) that segments each page into blocks of text. The analysis uses the 4,167 extant issues of 34 newspapers printed between 1770 and 1783.</dd>
+    </div>
+    <div class="method-row">
+      <dt>Prior research</dt>
+      <dd>
+        <p>Richard Merritt (1963, 1965) measured the emergence of an American identity in the colonial press. He sampled four random issues a year of one newspaper in each of five towns, from 1735 to 1775, and classified every name for the colonies and the colonists as either British, such as <i>His Majesty&rsquo;s subjects</i> or <i>colonies</i>, or American, such as <i>the continent</i>, <i>America</i> or <i>Americans</i>. This project adopts his list of names, counts them in every text of the archive rather than in a sample, and extends the period beyond 1775, where his study ends.</p>
+        <p>In a linguistic study of the newspapers of 1764&ndash;1783, Elisabetta Cecconi (2021) describes a shift in the press from <i>colonies</i> to <i>America</i> and then to <i>States</i>; the pair <i>United Colonies</i> / <i>United States</i> traces this last step. The pair <i>reconciliation</i> / <i>independence</i> follows the debate of 1776 as historians describe it.</p>
+      </dd>
+    </div>
+    <div class="method-row">
+      <dt>The measure</dt>
+      <dd>Each curve shows the proportion of a month&rsquo;s texts that contain a given term, including the spellings of the period. Proportions are used rather than totals because the number of pages varies considerably from month to month. A &ldquo;text&rdquo; is a single block of print, such as a paragraph, a letter or a notice. Monthly values are averaged over three months.</dd>
+    </div>
+    <div class="method-row">
+      <dt>Quotations</dt>
+      <dd>The quotations shown when hovering over the charts are verbatim, abridged excerpts from the dataset&rsquo;s transcription. As this text was produced by OCR, it may contain errors, and it has not yet been verified against the page images.</dd>
+    </div>
+    <div class="method-row">
+      <dt>Land and people</dt>
+      <dd>In these two charts, each line shows the proportion of texts that contain at least one term of that category, following Merritt&rsquo;s list. Whereas Merritt read each text, this analysis counts terms without regard to context, so a term may refer to other lands or peoples.</dd>
+    </div>
+    <div class="method-row">
+      <dt>Limits</dt>
+      <dd>
+        <ul>
+          <li>The newspapers reflect what printers chose to publish, not the opinion of the colonial population as a whole.</li>
+          <li>Coverage is uneven: the archive holds 7 newspapers for 1775 and 16 for 1776.</li>
+          <li>Reprinted texts are counted each time they appear, and the OCR misreads some words.</li>
+          <li>Newspapers printed in towns under British control are not treated separately.</li>
+          <li>The results have not yet been validated by reading a sample of texts; they should be read as indications rather than findings.</li>
+        </ul>
+      </dd>
+    </div>
+    <div class="method-row">
+      <dt>Sources</dt>
+      <dd>
+        <ul>
+          <li><a href="https://www.loc.gov/collections/chronicling-america/">Chronicling America</a>, Library of Congress</li>
+          <li>Revolution Crossroads: <a href="https://huggingface.co/datasets/RevolutionCrossroads/loc_chronicling_america_1770-1810">pages</a> and <a href="https://huggingface.co/datasets/RevolutionCrossroads/RevX_OCR_results">texts</a></li>
+          <li><a href="https://digital.newberry.org/ahcb/">Atlas of Historical County Boundaries</a>, Newberry Library</li>
+          <li><a href="https://github.com/topojson/world-atlas">world-atlas</a> (Natural Earth), coastline</li>
+        </ul>
+      </dd>
+    </div>
+    <div class="method-row">
+      <dt>References</dt>
+      <dd>
+        <ul class="method-references">
+          <li>Merritt, Richard L. &ldquo;Public Opinion in Colonial America: Content Analyzing the Colonial Press.&rdquo; <em>Public Opinion Quarterly</em> 27, no. 3 (1963).</li>
+          <li>Merritt, Richard L. &ldquo;The Emergence of American Nationalism: A Quantitative Approach.&rdquo; <em>American Quarterly</em> 17, no. 2 (1965).</li>
+          <li>Cecconi, Elisabetta. &ldquo;From &lsquo;British Subjects&rsquo; to &lsquo;American People&rsquo;.&rdquo; <em>Token</em> 12 (2021).</li>
+          <li>Continental Congress. <em>A Declaration by the Representatives of the United Colonies of North-America.</em> 6 July 1775.</li>
+        </ul>
+      </dd>
+    </div>
+  </dl>
+</section>
+
+<button class="theme-button" id="theme-button" type="button" aria-label="Switch to light mode">
+  <svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  <svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/words.js"></script>
+<script src="js/merritt.js"></script>
+<script src="js/search.js"></script>
+<script src="js/archive.js"></script>
+</body>
+</html>
